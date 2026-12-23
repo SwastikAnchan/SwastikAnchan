@@ -1,184 +1,139 @@
-<!-- ==========================================================
-     GITHUB PROFILE README: Swastik S Bangera
-     Theme: Dark | Violet | Cyan
-     Search for "EDIT:" to find the parts you should customize.
-========================================================== -->
+<!-- [Download README.md](/workspace/README.md) -->
+<!-- Swastik S Bangera • GitHub Profile -->
 
-<!-- ======================== HERO ======================== -->
+<!-- ==================== HEADER ==================== -->
 
 <div align="center">
 
-<!-- EDIT: change "Swastik%20S%20Bangera" if you prefer another display name (use %20 for spaces) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4c1d95,100:0e7490&height=180&section=header&text=Swastik%20S%20Bangera&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Swastik S Bangera"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:0E7490&height=180&section=header&text=Swastik%20S%20Bangera&fontSize=42&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn" alt="Swastik S Bangera"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=550&height=45&lines=Computer+Science+Undergraduate;Full+Stack+Developer;Computer+Vision+Enthusiast" alt="Typing animation: Computer Science Undergraduate, Full Stack Developer, Computer Vision Enthusiast"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=1500&color=22D3EE&center=true&vCenter=true&width=480&height=45&lines=Computer+Science+Undergraduate;Full-Stack+Developer;Computer+Vision+Enthusiast;Exploring+AI+and+Cybersecurity"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=1500&color=0E7490&center=true&vCenter=true&width=480&height=45&lines=Computer+Science+Undergraduate;Full-Stack+Developer;Computer+Vision+Enthusiast;Exploring+AI+and+Cybersecurity" alt="Computer Science Undergraduate, Full-Stack Developer and Computer Vision Enthusiast"/>
+</picture>
 
 <p>
-  Building practical web applications and exploring
-  AI-powered solutions to real-world problems.
+  Computer Science and Engineering undergraduate at <strong>NMAMIT, Nitte</strong>.<br/>
+  I build full-stack web applications and develop computer vision systems for real-world problems.
 </p>
+
+<!-- EDIT: Update social links here and in the contact section. -->
 
 <p>
   <a href="https://github.com/SwastikAnchan">
-    <img src="https://img.shields.io/badge/GitHub-Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+    <img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
   </a>
-  <a href="https://linkedin.com/in/Swastik-Bangera">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0369A1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
+  <a href="https://www.linkedin.com/in/swastik-bangera-181834332/">
+    <img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
   </a>
   <a href="mailto:bangeraswastik2004@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
+    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Swastik"/>
   </a>
 </p>
 
 </div>
 
----
+<!-- ==================== CURRENT FOCUS ==================== -->
 
-<!-- ======================== ABOUT ME ======================== -->
+<!-- EDIT: Refresh this terminal block as your priorities change. -->
 
-<h2 align="center">About Me</h2>
+<pre><code>❯ swastik --status
+
+  🎓  Studying    B.Tech CSE @ NMAMIT
+  ⚡  Building    MERN applications
+  🔧  Developing  REST APIs
+  👁️  Exploring   Computer vision
+  🔐  Interests   AI &amp; cybersecurity
+  🤝  Open to     Project collaborations
+</code></pre>
 
 <p align="center">
-  I'm a Computer Science and Engineering undergraduate with hands-on
-  experience in MERN stack development and computer vision.
-  I enjoy building full-stack applications, designing RESTful APIs,
-  and exploring AI-based solutions.
+  <a href="#-featured-projects"><strong>Projects</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#-tech-stack"><strong>Tech Stack</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#-experience--leadership"><strong>Experience</strong></a>
+  &nbsp; · &nbsp;
+  <a href="#-github-activity"><strong>Activity</strong></a>
 </p>
 
-<!-- EDIT: keep these short; details live in the sections below -->
-- 🎓 **Education:** B.Tech in Computer Science and Engineering, NMAM Institute of Technology, Nitte
-- 💼 **Experience:** Full-Stack Development Intern at Inventeron Technologies, Bangalore
-- 🔬 **Interests:** Software development, artificial intelligence, and cybersecurity
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:4C1D95,35:7C3AED,65:22D3EE,100:0E7490&animation=fadeIn" alt=""/>
 
----
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
-<!-- ======================== TECH STACK ======================== -->
+## 🚀 Featured Projects
 
-<h2 align="center">Technical Skills</h2>
-
-<div align="center">
-
-<!-- EDIT: add or remove skills by changing the ids after "?i=" (full list: https://skillicons.dev).
-     Example: add TypeScript and Docker back with "ts" and "docker" if you still use them. -->
-
-<h3>Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark" alt="Java, C++, Python, JavaScript"/>
-
-<h3>Frontend Development</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="HTML, CSS, React"/>
-
-<h3>Backend Development</h3>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js"/>
-
-<h3>Databases</h3>
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark" alt="MongoDB, MySQL, Firebase"/>
-
-<h3>Computer Vision</h3>
-
-<img src="https://img.shields.io/badge/YOLOv8-4c1d95?style=for-the-badge" alt="YOLOv8"/>
-<img src="https://img.shields.io/badge/MediaPipe-0E7490?style=for-the-badge" alt="MediaPipe"/>
-<img src="https://img.shields.io/badge/OpenCV-6D28D9?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-
-<h3>Tools &amp; Libraries</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git and GitHub"/>
-<img src="https://img.shields.io/badge/Redux-6D28D9?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/>
-<img src="https://img.shields.io/badge/Axios-0E7490?style=for-the-badge&logo=axios&logoColor=white" alt="Axios"/>
-
-</div>
-
----
-
-<!-- ======================== EXPERIENCE ======================== -->
-
-<h2 align="center">Experience</h2>
-
-<h3 align="center">Full-Stack Development Intern: Inventeron Technologies</h3>
-
-<p align="center"><i>Bangalore | December 2024 – March 2025</i></p>
-
-- Developed responsive frontend interfaces using React.js.
-- Built RESTful APIs using Node.js and Express.js.
-- Integrated MongoDB for application data management.
-- Implemented state management and API communication using Redux and Axios.
-
----
-
-<!-- ======================== FEATURED PROJECTS ======================== -->
-
-<h2 align="center">Featured Projects</h2>
-
-<!-- EDIT: to add a project, copy a whole <td>...</td> block into a new <tr>.
-     Keep the blank lines right after <td> and before </td> so the Markdown inside renders. -->
 <table align="center">
+<tr>
+<th width="50%" align="center">
+  Student Academic Management System
+</th>
+<th width="50%" align="center">
+  Driver Drowsiness &amp; Distraction Detection
+</th>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">Student Academic Management System</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-0E7490?style=for-the-badge" alt="MERN Stack"/>
+  <img src="https://img.shields.io/badge/MERN-4C1D95?style=flat-square" alt="MERN stack"/>
+  <img src="https://img.shields.io/badge/Full_Stack-0E7490?style=flat-square" alt="Full-stack development"/>
 </p>
 
-A full-stack academic management platform designed to streamline student, teacher, and administrator communication and class management.
+A centralized platform for managing academic activities and communication across student, teacher and administrator roles.
 
-**Technologies**
+**Engineering Highlights**
 
-- MongoDB
-- Express.js
-- React.js
-- Node.js
+- Built role-specific workflows for students, teachers and administrators.
+- Integrated class management and academic communication into a single web application.
+- Connected a React frontend to a Node.js and Express backend with MongoDB persistence.
 
-**Highlights**
+**Built With**
 
-- Full-stack web application development
-- Academic and class management workflows
-- Role-oriented user workflows for students, teachers, and administrators
+`React` `Node.js` `Express.js` `MongoDB`
 
-<p align="center">
-  <!-- EDIT: replace this line with a "View Repository" button (copy the one from the next card) once the repo is public -->
-  <i>Repository link to be added.</i>
-</p>
+<!-- EDIT: Add deployment URL, active users or measured performance improvements here. -->
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3 align="center">
-  <a href="https://github.com/SwastikAnchan/Driver-Drowsiness-and-Distraction-Detection-System-using-Yolo">
-    Driver Drowsiness &amp; Distraction Detection
-  </a>
-</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/YOLOv8-4c1d95?style=for-the-badge" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/YOLOv8-4C1D95?style=flat-square" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/Computer_Vision-0E7490?style=flat-square" alt="Computer vision"/>
 </p>
 
-A real-time driver monitoring system that detects drowsiness, yawning, distraction, and mobile phone usage.
+A real-time driver monitoring system that identifies fatigue, distraction, yawning and mobile phone usage.
 
-**Technologies**
+**Engineering Highlights**
 
-- Python and OpenCV
-- YOLOv8
-- MediaPipe
+- Combined YOLOv8 and MediaPipe for real-time driver monitoring.
+- Enhanced low-light video and added night-vision support.
+- Implemented voice alerts, CSV event logging and automatic camera reconnection.
 
-**Key Features**
+**Built With**
 
-- Real-time driver monitoring
-- Low-light enhancement and night-vision support
-- Voice alerts for detected risks
-- CSV event logging
-- Automatic camera reconnection
+`Python` `YOLOv8` `OpenCV` `MediaPipe`
 
-<p align="center">
-  <a href="https://github.com/SwastikAnchan/Driver-Drowsiness-and-Distraction-Detection-System-using-Yolo">
-    <img src="https://img.shields.io/badge/View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View driver detection repository"/>
-  </a>
-</p>
+<!-- EDIT: Add verified detection accuracy, inference FPS or latency here. -->
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+<!-- EDIT: Replace this placeholder with a linked badge when the repository is public. -->
+
+<img src="https://img.shields.io/badge/Repo_Pending-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="Student Academic Management System repository link pending"/>
+
+</td>
+<td align="center">
+
+<a href="https://github.com/SwastikAnchan/Driver-Drowsiness-and-Distraction-Detection-System-using-Yolo">
+  <img src="https://img.shields.io/badge/View_Source-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="View Driver Drowsiness and Distraction Detection repository"/>
+</a>
 
 </td>
 </tr>
@@ -186,78 +141,277 @@ A real-time driver monitoring system that detects drowsiness, yawning, distracti
 
 <p align="center">
   <a href="https://github.com/SwastikAnchan?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Projects-22D3EE?style=for-the-badge&logo=github&logoColor=black" alt="Explore GitHub repositories"/>
+    <img src="https://img.shields.io/badge/Explore_All_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore all GitHub repositories"/>
   </a>
 </p>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0E7490,35:22D3EE,65:7C3AED,100:4C1D95&animation=fadeIn" alt=""/>
 
-<!-- ======================== EDUCATION ======================== -->
+<!-- ==================== TECH STACK ==================== -->
 
-<h2 align="center">Education</h2>
+## 🛠 Tech Stack
+
+<!-- EDIT: Update skills by changing the identifiers after ?i= at skillicons.dev. -->
+
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>Languages</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,cpp,python,js&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js&theme=light" width="200" alt="Java, C++, Python and JavaScript"/>
+</picture>
+
+<p>Java · C++ · Python · JavaScript</p>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>Frontend</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,redux&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,redux&theme=light" width="200" alt="HTML, CSS, React and Redux"/>
+</picture>
+
+<p>HTML · CSS · React · Redux</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>Backend &amp; APIs</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" width="100" alt="Node.js and Express.js"/>
+</picture>
+
+<p>Node.js · Express.js · REST APIs</p>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>Databases</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&theme=light" width="150" alt="MongoDB, MySQL and Firebase"/>
+</picture>
+
+<p>MongoDB · MySQL · Firebase</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center" valign="top">
+
+<h3>Computer Vision</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/YOLOv8-4C1D95?style=flat-square" alt="YOLOv8"/>
+  <img src="https://img.shields.io/badge/MediaPipe-0E7490?style=flat-square" alt="MediaPipe"/>
+  <img src="https://img.shields.io/badge/OpenCV-7C3AED?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+</p>
+
+<p>Object detection · Real-time video analysis</p>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<h3>Tools &amp; Libraries</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Git-4C1D95?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0E7490?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Axios-7C3AED?style=flat-square&logo=axios&logoColor=white" alt="Axios"/>
+</p>
+
+<p>Version control · API integration</p>
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:4C1D95,35:7C3AED,65:22D3EE,100:0E7490&animation=fadeIn" alt=""/>
+
+<!-- ==================== EXPERIENCE & LEADERSHIP ==================== -->
+
+## 💼 Experience & Leadership
+
+<table align="center">
+<tr>
+<th width="50%" align="center">
+  Full-Stack Development Intern
+</th>
+<th width="50%" align="center">
+  Student Council President
+</th>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 <p align="center">
-  <b>B.Tech: Computer Science and Engineering</b><br />
-  NMAM Institute of Technology, Nitte | 2025–2028
+  <strong>Inventeron Technologies</strong><br/>
+  <sub>Bangalore · December 2024 – March 2025</sub>
 </p>
 
 <p align="center">
-  <b>Diploma: Computer Science and Engineering</b><br />
-  N.R.A.M. Polytechnic, Nitte | 2022–2025
+  <img src="https://img.shields.io/badge/Engineering-7C3AED?style=flat-square" alt="Software engineering internship"/>
 </p>
 
----
+- Developed responsive React interfaces for web applications.
+- Built RESTful APIs using Node.js and Express.js.
+- Integrated MongoDB for application data storage and retrieval.
+- Managed frontend state with Redux and connected API endpoints using Axios.
 
-<!-- ======================== LEADERSHIP & RESEARCH ======================== -->
+<!-- EDIT: Add verified internship deliverables or performance metrics here. -->
 
-<h2 align="center">Leadership &amp; Research</h2>
+</td>
+<td width="50%" valign="top">
 
-<h3 align="center">Student Council President: N.R.A.M. Polytechnic (2024–2025)</h3>
+<p align="center">
+  <strong>N.R.A.M. Polytechnic</strong><br/>
+  <sub>Nitte · 2024–2025</sub>
+</p>
 
-- Led an 11-member team.
-- Organized more than 10 academic and extracurricular events.
-- Increased student participation by 30%.
+<p align="center">
+  <img src="https://img.shields.io/badge/Leadership-0E7490?style=flat-square" alt="Student leadership"/>
+</p>
 
-<h3 align="center">Research Presentation: 4th ITSE State-Level Student Convention, KPT Mangalore (2024)</h3>
+- Led an **11-member student council** across academic and extracurricular initiatives.
+- Organized **10+ events**, coordinating planning and execution across the team.
+- Increased student participation by **30%**.
 
-Presented *Emerging Trends in Computer Science*, covering AI-driven threat detection, Zero Trust security, blockchain for IoT, and post-quantum cryptography.
+</td>
+</tr>
 
----
+<tr>
+<td align="center">
+  <img src="https://img.shields.io/badge/Stack-MERN-7C3AED?style=flat-square&labelColor=0D1117" alt="MERN development stack"/>
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/Participation-%2B30%25-0E7490?style=flat-square&labelColor=0D1117" alt="30 percent increase in participation"/>
+</td>
+</tr>
+</table>
 
-<!-- ======================== GITHUB ANALYTICS ======================== -->
+<!-- ==================== RESEARCH ==================== -->
 
-<h2 align="center">GitHub Analytics</h2>
+## 🔬 Research & Presentation
 
-<!-- These cards come from free external services (github-readme-stats on vercel.app and
-     streak-stats on demolab.com). They are optional and may occasionally be slow or fail.
-     If one breaks, delete its <img> line. -->
+<table>
+<tr>
+<td valign="top">
+
+<h3>Emerging Trends in Computer Science</h3>
+
+<strong>4th ITSE State-Level Student Convention</strong><br/>
+<sub>KPT Mangalore · 2024</sub>
+
+<p>
+  Presented emerging approaches to securing intelligent and connected systems, covering AI-driven threat detection, Zero Trust security, blockchain for IoT and post-quantum cryptography.
+</p>
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-4C1D95?style=flat-square" alt="Artificial intelligence"/>
+<img src="https://img.shields.io/badge/Cybersecurity-0E7490?style=flat-square" alt="Cybersecurity"/>
+<img src="https://img.shields.io/badge/IoT-7C3AED?style=flat-square" alt="Internet of Things"/>
+<img src="https://img.shields.io/badge/Post--Quantum_Cryptography-0E7490?style=flat-square" alt="Post-quantum cryptography"/>
+
+<!-- EDIT: Add a link to your presentation slides or certificate here. -->
+
+</td>
+</tr>
+</table>
+
+<!-- ==================== EDUCATION ==================== -->
+
+## 🎓 Education
+
+| Qualification | Institution | Duration |
+| :--- | :--- | :---: |
+| **B.Tech**<br>Computer Science and Engineering | NMAM Institute of Technology (NMAMIT), Nitte | `2025–2028` |
+| **Diploma**<br>Computer Science and Engineering | N.R.A.M. Polytechnic, Nitte | `2022–2025` |
+
+<!-- EDIT: Add verified CGPA, distinctions or academic achievements here. -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0E7490,35:22D3EE,65:7C3AED,100:4C1D95&animation=fadeIn" alt=""/>
+
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+## 📊 GitHub Activity
+
+<!-- Dynamic cards depend on external SVG services and may occasionally be unavailable. -->
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SwastikAnchan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikAnchan&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages"/>
+<a href="https://github.com/SwastikAnchan">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SwastikAnchan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=7C3AED&text_color=CBD5E1&ring_color=7C3AED&rank_icon=github&border_radius=10" alt="Swastik's GitHub statistics"/>
+</a>
+<a href="https://github.com/SwastikAnchan?tab=repositories">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikAnchan&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1&border_radius=10" alt="Most frequently used programming languages in public repositories"/>
+</a>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=SwastikAnchan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<a href="https://github.com/SwastikAnchan">
+  <img width="500" src="https://streak-stats.demolab.com/?user=SwastikAnchan&hide_border=true&background=0D1117&ring=7C3AED&fire=22D3EE&currStreakLabel=22D3EE&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=22D3EE&dates=CBD5E1&stroke=4C1D95&border_radius=10" alt="GitHub contributions, current streak and longest streak"/>
+</a>
+
+<br/><br/>
+
+<!-- Contribution graph updates automatically through the activity graph service. -->
+
+<a href="https://github.com/SwastikAnchan?tab=overview">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SwastikAnchan&bg_color=0D1117&color=22D3EE&line=7C3AED&point=22D3EE&area=true&area_color=4C1D95&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="Swastik's GitHub contribution activity over the past month"/>
+</a>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:4C1D95,35:7C3AED,65:22D3EE,100:0E7490&animation=fadeIn" alt=""/>
 
-<!-- ======================== CONTACT ======================== -->
+<!-- ==================== CONTACT ==================== -->
 
-<h2 align="center">Connect With Me</h2>
+<h2 align="center">🤝 Let's Connect</h2>
 
-<p align="center">
-  I'm interested in software development, full-stack engineering,
-  computer vision, and collaborative projects.<br />
-  The best way to reach me is by email:
-  <a href="mailto:bangeraswastik2004@gmail.com">bangeraswastik2004@gmail.com</a><br />
-  You can also find me on <a href="https://linkedin.com/in/Swastik-Bangera">LinkedIn</a>.
+<div align="center">
+
+<p>
+  Interested in <strong>full-stack engineering</strong>, <strong>computer vision</strong><br/>
+  or building something together?
 </p>
 
-<p align="center">
-  <i>Building, learning, and improving one project at a time.</i>
+<p>
+  I'm open to software development opportunities and collaborative projects.
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4c1d95,100:0e7490&height=100&section=footer" width="100%" alt="Footer banner"/>
+<!-- EDIT: Add a portfolio or resume badge alongside these links when available. -->
+
+<p>
+  <a href="mailto:bangeraswastik2004@gmail.com">
+    <img src="https://img.shields.io/badge/Send_an_Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email to Swastik"/>
+  </a>
+  <a href="https://www.linkedin.com/in/swastik-bangera-181834332/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0E7490?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Swastik on LinkedIn"/>
+  </a>
+</p>
+
+<p>
+  <a href="mailto:bangeraswastik2004@gmail.com">bangeraswastik2004@gmail.com</a>
+</p>
+
+<br/>
+
+<sub>Swastik S Bangera · Full-Stack Development · Computer Vision</sub>
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:0E7490&height=110&section=footer&animation=fadeIn" alt=""/>
