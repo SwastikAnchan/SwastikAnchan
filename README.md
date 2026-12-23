@@ -1,11 +1,13 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=65&section=header&color=0:4C1D95,45:7C3AED,100:22D3EE" alt="">
+<img width="100%" src="assets/terminal.svg" alt="Swastik S Bangera — Full-stack developer and computer vision enthusiast. A pixel cat codes above a neon city.">
 
-# Swastik S Bangera
+<p align="center">
+<a href="https://github.com/SwastikAnchan"><strong>@SwastikAnchan</strong></a> &nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/swastik-bangera-181834332/">LinkedIn</a> &nbsp; / &nbsp;
+<a href="mailto:bangeraswastik2004@gmail.com">Email</a> &nbsp; / &nbsp;
+<a href="https://github.com/SwastikAnchan?tab=repositories">Repositories</a>
+</p>
 
-**Full-stack developer · Computer vision**  
-B.Tech CSE at NMAMIT, Nitte · Former full-stack intern at Inventeron Technologies
-
-[Email me](mailto:bangeraswastik2004@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/swastik-bangera-181834332/) &nbsp; / &nbsp; [GitHub](https://github.com/SwastikAnchan) &nbsp; / &nbsp; [All repositories ↗](https://github.com/SwastikAnchan?tab=repositories)
+<p align="center">B.Tech CSE at <strong>NMAMIT, Nitte</strong> · Former full-stack intern at <strong>Inventeron Technologies</strong></p>
 
 <!-- Edit both typing URLs when your focus changes. -->
 <picture>
@@ -13,26 +15,24 @@ B.Tech CSE at NMAMIT, Nitte · Former full-stack intern at Inventeron Technologi
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2300&pause=3500&color=0E7490&width=350&height=28&lines=%24+focus+--+real-time+video;%24+focus+--+MERN+and+REST+APIs" alt="Current focus — real-time video, MERN and REST APIs">
 </picture>
 
-### Selected work
+<img width="100%" src="assets/line.svg" alt="">
+
+### ~/projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<sub>01 &nbsp; / &nbsp; COMPUTER VISION</sub>
-<h3>Driver Drowsiness &amp; Distraction Detection</h3>
-<p>Built a real-time monitor that detects yawning, drowsiness, distraction and phone use. It warns the driver by voice and logs each event to CSV.</p>
-<p>Added low-light enhancement, night vision and automatic camera reconnection.</p>
+<img width="100%" src="assets/driver.svg" alt="Driver monitoring with YOLOv8, OpenCV and MediaPipe">
+<p><strong>Driver Drowsiness &amp; Distraction Detection</strong></p>
+<p>Built a real-time Python monitor that spots yawning, fatigue, distraction and phone use. It gives voice alerts and logs events to CSV.</p>
+<details><summary>Camera reliability</summary><p>Added low-light enhancement, night vision and automatic reconnection after a camera disconnect.</p></details>
 </td>
 <td width="50%" valign="top">
-<sub>02 &nbsp; / &nbsp; WEB APPLICATION</sub>
-<h3>Student Academic Management System</h3>
-<p>Built a shared workspace where students, teachers and administrators manage classes and communicate.</p>
-<p>Designed separate workflows for each role and connected the React interface to an Express API backed by MongoDB.</p>
+<img width="100%" src="assets/campus.svg" alt="Academic portal built with React, Node.js and MongoDB">
+<p><strong>Student Academic Management System</strong></p>
+<p>Built a MERN app for managing classes and communication. Students, teachers and administrators each have their own workflows.</p>
+<details><summary>Application architecture</summary><p>Connected the React interface to an Express API on Node.js and stored academic data in MongoDB.</p></details>
 </td>
-</tr>
-<tr>
-<td><sub>Python · YOLOv8 · MediaPipe · OpenCV</sub></td>
-<td><sub>MERN · MongoDB · Express · React · Node.js</sub></td>
 </tr>
 <!-- Add measured FPS and test conditions above when available. -->
 <tr>
@@ -42,7 +42,40 @@ B.Tech CSE at NMAMIT, Nitte · Former full-stack intern at Inventeron Technologi
 </tr>
 </table>
 
-### Experience & leadership
+<img src="assets/line.svg" width="100%" alt="">
+
+### ~/toolkit
+
+<table>
+<tr>
+<td width="50%"><img width="100%" src="assets/web.svg" alt="Web — React, Redux, Axios, JavaScript, HTML, CSS"></td>
+<td width="50%"><img width="100%" src="assets/api.svg" alt="Backend — Node.js, Express, REST, MongoDB, MySQL, Firebase"></td>
+</tr>
+<tr>
+<td width="50%"><img width="100%" src="assets/ml.svg" alt="Vision — Python, YOLOv8, OpenCV, MediaPipe"></td>
+<td width="50%"><img width="100%" src="assets/dev.svg" alt="Toolkit — Java, C++, Git, GitHub"></td>
+</tr>
+</table>
+
+<details>
+<summary>View skills as text</summary>
+
+
+
+<table>
+<tr>
+<td width="50%"><strong>Web interfaces</strong><br>JavaScript · React · Redux · Axios · HTML · CSS</td>
+<td width="50%"><strong>APIs &amp; data</strong><br>Node.js · Express.js · REST · MongoDB · MySQL · Firebase</td>
+</tr>
+<tr>
+<td><strong>Computer vision</strong><br>Python · OpenCV · MediaPipe · YOLOv8</td>
+<td><strong>Languages &amp; tools</strong><br>Java · C++ · Git · GitHub</td>
+</tr>
+</table>
+
+</details>
+
+### ~/experience
 
 <table>
 <tr>
@@ -59,24 +92,16 @@ B.Tech CSE at NMAMIT, Nitte · Former full-stack intern at Inventeron Technologi
 </tr>
 </table>
 
-### Tech stack
-
-<table>
-<tr>
-<td width="50%"><strong>Web interfaces</strong><br>JavaScript · React · Redux · Axios · HTML · CSS</td>
-<td width="50%"><strong>APIs &amp; data</strong><br>Node.js · Express.js · REST · MongoDB · MySQL · Firebase</td>
-</tr>
-<tr>
-<td><strong>Computer vision</strong><br>Python · OpenCV · MediaPipe · YOLOv8</td>
-<td><strong>Languages &amp; tools</strong><br>Java · C++ · Git · GitHub</td>
-</tr>
-</table>
-
-### Education
+### ~/education
 
 **Computer Science and Engineering**  
 `2025–2028` &nbsp; B.Tech · NMAM Institute of Technology (NMAMIT), Nitte  
 `2022–2025` &nbsp; Diploma · N.R.A.M. Polytechnic, Nitte
+
+### ~/contributions
+
+<!-- The included GitHub Actions workflow updates this calendar daily. -->
+<a href="https://github.com/SwastikAnchan?tab=overview"><img width="100%" src="assets/snake.svg" alt="Animated cyan snake collecting Swastik’s GitHub contributions from the past year"></a>
 
 <details>
 <summary><strong>GitHub activity &amp; contribution streak</strong></summary>
@@ -87,9 +112,9 @@ B.Tech CSE at NMAMIT, Nitte · Former full-stack intern at Inventeron Technologi
 </p>
 </details>
 
----
+<img src="assets/line.svg" width="100%" alt="">
 
 **Have a web or computer vision project in mind?**  
-[Email me at bangeraswastik2004@gmail.com ↗](mailto:bangeraswastik2004@gmail.com)
+[Email me at bangeraswastik2004@gmail.com](mailto:bangeraswastik2004@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=65&section=footer&color=0:22D3EE,55:7C3AED,100:4C1D95" alt="">
